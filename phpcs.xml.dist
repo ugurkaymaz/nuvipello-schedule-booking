@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<ruleset name="Nuvipello Schedule Booking">
+  <description>WordPress coding standards, security and PHP compatibility checks.</description>
+  <file>.</file>
+  <exclude-pattern>/vendor/*</exclude-pattern>
+  <exclude-pattern>/node_modules/*</exclude-pattern>
+  <exclude-pattern>/dist/*</exclude-pattern>
+  <exclude-pattern>/tests/*</exclude-pattern>
+  <arg name="extensions" value="php"/>
+  <arg value="ps"/>
+  <config name="testVersion" value="7.4-"/>
+  <config name="minimum_wp_version" value="6.6"/>
+  <rule ref="PHPCompatibilityWP"/>
+  <!-- Security and i18n rules gate the build. Style rules are advisory while the code base is compacted. -->
+  <rule ref="WordPress.Security"/>
+  <rule ref="WordPress.WP.I18n">
+    <properties><property name="text_domain" type="array"><element value="nuvipello-schedule-booking"/></property></properties>
+  </rule>
+  <rule ref="WordPress.NamingConventions.PrefixAllGlobals">
+    <properties><property name="prefixes" type="array"><element value="nuvsb"/></property></properties>
+  </rule>
+</ruleset>

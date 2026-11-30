@@ -1,0 +1,1402 @@
+# Nuvipello Schedule Booking translation template.
+msgid ""
+msgstr ""
+"Project-Id-Version: Nuvipello Schedule Booking 0.7.0\n"
+"POT-Creation-Date: 2026-11-30 10:53+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: nuvipello-schedule-booking\n"
+
+#: dashboard.php:11
+msgid "All requests"
+msgstr ""
+
+#: dashboard.php:12
+msgid "Pending"
+msgstr ""
+
+#: dashboard.php:13
+msgid "Approved"
+msgstr ""
+
+#: dashboard.php:14
+msgid "Declined"
+msgstr ""
+
+#: dashboard.php:36
+msgid "Good morning"
+msgstr ""
+
+#: dashboard.php:36
+msgid "Good afternoon"
+msgstr ""
+
+#: dashboard.php:36
+msgid "Good evening"
+msgstr ""
+
+#: dashboard.php:39
+msgid "Nuvipello Schedule Booking"
+msgstr ""
+
+#: dashboard.php:39
+msgid "Staff dashboard"
+msgstr ""
+
+#: dashboard.php:41
+#, php-format
+msgid "%1$s, %2$s"
+msgstr ""
+
+#: dashboard.php:42
+msgid "You are all caught up. Nothing is waiting."
+msgstr ""
+
+#: dashboard.php:43 dashboard.php:138
+msgid "Add slot"
+msgstr ""
+
+#: dashboard.php:44
+msgid "Log out"
+msgstr ""
+
+#: dashboard.php:54
+msgid "Booking requests"
+msgstr ""
+
+#: dashboard.php:56
+msgid "All"
+msgstr ""
+
+#: dashboard.php:58
+msgid "No requests here yet."
+msgstr ""
+
+#: dashboard.php:76
+msgid "Phone:"
+msgstr ""
+
+#: dashboard.php:79
+msgid "Note:"
+msgstr ""
+
+#: dashboard.php:89
+msgid "Approve"
+msgstr ""
+
+#: dashboard.php:91 dashboard.php:153
+msgid "Cancel"
+msgstr ""
+
+#: dashboard.php:91
+msgid "Decline"
+msgstr ""
+
+#: dashboard.php:97
+msgid "Today’s appointments"
+msgstr ""
+
+#: dashboard.php:106
+msgid "No appointments scheduled today."
+msgstr ""
+
+#: dashboard.php:107
+msgid "Upcoming slots"
+msgstr ""
+
+#: dashboard.php:107
+msgid "Add"
+msgstr ""
+
+#: dashboard.php:108
+msgid "No slots yet. Add the first one."
+msgstr ""
+
+#: dashboard.php:115
+msgid "Archived"
+msgstr ""
+
+#: dashboard.php:117
+msgid "Closed by service calendar"
+msgstr ""
+
+#: dashboard.php:119 includes/services-admin.php:44
+msgid "Closed"
+msgstr ""
+
+#: dashboard.php:121
+#, php-format
+msgid "%1$d of %2$d booked"
+msgstr ""
+
+#: dashboard.php:128
+msgid "Edit"
+msgstr ""
+
+#: dashboard.php:131
+msgid "Recent activity"
+msgstr ""
+
+#: dashboard.php:138
+msgid "Edit slot"
+msgstr ""
+
+#: dashboard.php:138
+msgid "Close"
+msgstr ""
+
+#: dashboard.php:144
+msgid "Service"
+msgstr ""
+
+#: dashboard.php:150
+msgid "Date and time"
+msgstr ""
+
+#: dashboard.php:151
+msgid "Capacity"
+msgstr ""
+
+#: dashboard.php:152
+#, php-format
+msgid "Time zone: %s. Pending and approved requests hold places."
+msgstr ""
+
+#: dashboard.php:153
+msgid "Save slot"
+msgstr ""
+
+#: dashboard.php:154
+msgid "Reopen slot"
+msgstr ""
+
+#: dashboard.php:154
+msgid "Close slot"
+msgstr ""
+
+#: dashboard.php:155
+msgid "Remove from schedule"
+msgstr ""
+
+#: dashboard.php:42
+#, php-format
+msgid "%d request is waiting for your decision."
+msgid_plural "%d requests are waiting for your decision."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/packs.php:14
+msgid "Standard"
+msgstr ""
+
+#: includes/packs.php:14 includes/packs.php:17 includes/packs.php:18 includes/packs.php:19
+msgid "Your name"
+msgstr ""
+
+#: includes/packs.php:14
+msgid "Number of guests"
+msgstr ""
+
+#: includes/packs.php:15 includes/packs.php:44
+msgid "Education"
+msgstr ""
+
+#: includes/packs.php:15
+msgid "Parent or guardian name"
+msgstr ""
+
+#: includes/packs.php:15 includes/packs.php:16 visitor.php:88
+msgid "People attending"
+msgstr ""
+
+#: includes/packs.php:16
+msgid "Health and wellbeing"
+msgstr ""
+
+#: includes/packs.php:16
+msgid "Full name"
+msgstr ""
+
+#: includes/packs.php:17
+msgid "Beauty and personal care"
+msgstr ""
+
+#: includes/packs.php:17
+msgid "Number of people"
+msgstr ""
+
+#: includes/packs.php:18 includes/packs.php:103
+msgid "Classes and fitness"
+msgstr ""
+
+#: includes/packs.php:18
+msgid "Number of places"
+msgstr ""
+
+#: includes/packs.php:19
+msgid "Professional services"
+msgstr ""
+
+#: includes/packs.php:19 includes/packs.php:20
+msgid "Number of attendees"
+msgstr ""
+
+#: includes/packs.php:20 includes/packs.php:46 includes/packs.php:117
+msgid "Events and venues"
+msgstr ""
+
+#: includes/packs.php:42
+msgid "General"
+msgstr ""
+
+#: includes/packs.php:43
+msgid "Appointments"
+msgstr ""
+
+#: includes/packs.php:45
+msgid "Fitness and classes"
+msgstr ""
+
+#: includes/packs.php:54
+msgid "Company or organisation"
+msgstr ""
+
+#: includes/packs.php:55
+msgid "Reason for booking"
+msgstr ""
+
+#: includes/packs.php:56
+msgid "Preferred way to be contacted"
+msgstr ""
+
+#: includes/packs.php:56
+msgid "Email"
+msgstr ""
+
+#: includes/packs.php:56 visitor.php:63
+msgid "Phone"
+msgstr ""
+
+#: includes/packs.php:56
+msgid "Either"
+msgstr ""
+
+#: includes/packs.php:57
+msgid "How did you hear about us?"
+msgstr ""
+
+#: includes/packs.php:58
+msgid "Access or accessibility needs"
+msgstr ""
+
+#: includes/packs.php:59
+msgid "I have booked before"
+msgstr ""
+
+#: includes/packs.php:60
+msgid "Preferred team member"
+msgstr ""
+
+#: includes/packs.php:61
+msgid "What would you like to discuss?"
+msgstr ""
+
+#: includes/packs.php:62
+msgid "Child’s name"
+msgstr ""
+
+#: includes/packs.php:63
+msgid "Age or year group"
+msgstr ""
+
+#: includes/packs.php:64
+msgid "Programme of interest"
+msgstr ""
+
+#: includes/packs.php:65
+msgid "Preferred start date"
+msgstr ""
+
+#: includes/packs.php:66
+msgid "A sibling already attends"
+msgstr ""
+
+#: includes/packs.php:67
+msgid "Experience level"
+msgstr ""
+
+#: includes/packs.php:67
+msgid "Beginner"
+msgstr ""
+
+#: includes/packs.php:67
+msgid "Intermediate"
+msgstr ""
+
+#: includes/packs.php:67
+msgid "Advanced"
+msgstr ""
+
+#: includes/packs.php:68
+msgid "Your goal"
+msgstr ""
+
+#: includes/packs.php:69
+msgid "Dietary requirements"
+msgstr ""
+
+#: includes/packs.php:79
+msgid "School and nursery"
+msgstr ""
+
+#: includes/packs.php:80
+msgid "Tours, open days, taster sessions, admissions calls and parent meetings."
+msgstr ""
+
+#: includes/packs.php:82
+msgid "School tour"
+msgstr ""
+
+#: includes/packs.php:83
+msgid "Open day"
+msgstr ""
+
+#: includes/packs.php:84
+msgid "Taster / trial session"
+msgstr ""
+
+#: includes/packs.php:85
+msgid "Admissions call"
+msgstr ""
+
+#: includes/packs.php:86
+msgid "Parent–teacher meeting"
+msgstr ""
+
+#: includes/packs.php:88
+msgid "Clinics and wellbeing"
+msgstr ""
+
+#: includes/packs.php:89
+msgid "Consultations, follow-ups and check-ups. Avoid asking for medical details in the form."
+msgstr ""
+
+#: includes/packs.php:91
+msgid "Initial consultation"
+msgstr ""
+
+#: includes/packs.php:92
+msgid "Follow-up appointment"
+msgstr ""
+
+#: includes/packs.php:93
+msgid "Check-up"
+msgstr ""
+
+#: includes/packs.php:95
+msgid "Salons and beauty"
+msgstr ""
+
+#: includes/packs.php:96
+msgid "Haircuts, colour, treatments and quick consultations."
+msgstr ""
+
+#: includes/packs.php:98
+msgid "Haircut"
+msgstr ""
+
+#: includes/packs.php:99
+msgid "Colour service"
+msgstr ""
+
+#: includes/packs.php:100
+msgid "Treatment"
+msgstr ""
+
+#: includes/packs.php:101
+msgid "Quick consultation"
+msgstr ""
+
+#: includes/packs.php:104
+msgid "Group classes, personal training and free trials."
+msgstr ""
+
+#: includes/packs.php:106
+msgid "Group class"
+msgstr ""
+
+#: includes/packs.php:107
+msgid "Personal training"
+msgstr ""
+
+#: includes/packs.php:108
+msgid "Free trial session"
+msgstr ""
+
+#: includes/packs.php:110
+msgid "Consultants and coaches"
+msgstr ""
+
+#: includes/packs.php:111
+msgid "Discovery calls, consultations and review meetings."
+msgstr ""
+
+#: includes/packs.php:113
+msgid "Discovery call"
+msgstr ""
+
+#: includes/packs.php:114
+msgid "Consultation"
+msgstr ""
+
+#: includes/packs.php:115
+msgid "Review meeting"
+msgstr ""
+
+#: includes/packs.php:118
+msgid "Workshops, open evenings and private viewings."
+msgstr ""
+
+#: includes/packs.php:120
+msgid "Workshop"
+msgstr ""
+
+#: includes/packs.php:121
+msgid "Open evening"
+msgstr ""
+
+#: includes/packs.php:122
+msgid "Private viewing"
+msgstr ""
+
+#: includes/services-admin.php:23
+msgid "Label"
+msgstr ""
+
+#: includes/services-admin.php:24
+msgid "Type"
+msgstr ""
+
+#: includes/services-admin.php:25
+msgid "Text"
+msgstr ""
+
+#: includes/services-admin.php:26 visitor.php:86
+msgid "Date"
+msgstr ""
+
+#: includes/services-admin.php:27
+msgid "Checkbox"
+msgstr ""
+
+#: includes/services-admin.php:28
+msgid "Choice list"
+msgstr ""
+
+#: includes/services-admin.php:29
+msgid "Choices, separated by commas"
+msgstr ""
+
+#: includes/services-admin.php:30
+msgid "Add a field"
+msgstr ""
+
+#: includes/services-admin.php:31
+msgid "Remove"
+msgstr ""
+
+#: includes/services-admin.php:32
+msgid "From"
+msgstr ""
+
+#: includes/services-admin.php:33
+msgid "To (optional)"
+msgstr ""
+
+#: includes/services-admin.php:34
+msgid "Add a period"
+msgstr ""
+
+#: includes/services-admin.php:35
+msgid "Add Christmas break"
+msgstr ""
+
+#: includes/services-admin.php:36
+msgid "No extra fields yet."
+msgstr ""
+
+#: includes/services-admin.php:37
+msgid "Nothing added yet."
+msgstr ""
+
+#: includes/services-admin.php:38
+msgid "The end date is before the start date."
+msgstr ""
+
+#: includes/services-admin.php:39
+msgid "Add at least one choice."
+msgstr ""
+
+#: includes/services-admin.php:40
+msgid "Give every field a label."
+msgstr ""
+
+#: includes/services-admin.php:41
+msgid "Previous month"
+msgstr ""
+
+#: includes/services-admin.php:42
+msgid "Next month"
+msgstr ""
+
+#: includes/services-admin.php:43
+msgid "Bookable"
+msgstr ""
+
+#: includes/services-admin.php:45
+msgid "Outside term"
+msgstr ""
+
+#: includes/services-admin.php:46 includes/services-admin.php:140
+msgid "Copy"
+msgstr ""
+
+#: includes/services-admin.php:47
+msgid "Copied"
+msgstr ""
+
+#: includes/services-admin.php:48
+msgid "Sarah"
+msgstr ""
+
+#: includes/services-admin.php:49
+msgid "Nothing here yet. The site default text is used."
+msgstr ""
+
+#: includes/services-admin.php:50
+msgid "Please enter a service name."
+msgstr ""
+
+#: includes/services-admin.php:57
+msgid "Service saved."
+msgstr ""
+
+#: includes/services-admin.php:58 includes/services-admin.php:59
+msgid "Template installed. Review each service, then add slots."
+msgstr ""
+
+#: includes/services-admin.php:60
+msgid "Service deleted."
+msgstr ""
+
+#: includes/services-admin.php:63
+msgid "Choose a unique service name."
+msgstr ""
+
+#: includes/services-admin.php:64
+msgid "Places must be between 1 and 50, and the duration between 1 and 1440 minutes."
+msgstr ""
+
+#: includes/services-admin.php:65
+msgid "Check the dates. Every period needs a valid start date that is not after its end date."
+msgstr ""
+
+#: includes/services-admin.php:66
+msgid "Check the extra fields. Every field needs a label, and choice lists need at least one choice."
+msgstr ""
+
+#: includes/services-admin.php:67
+msgid "Choose how bookings are approved."
+msgstr ""
+
+#: includes/services-admin.php:68
+msgid "The service could not be saved. Please try again."
+msgstr ""
+
+#: includes/services-admin.php:69
+msgid "This service still has slots. Remove or move those slots first."
+msgstr ""
+
+#: includes/services-admin.php:94
+msgid "Site default"
+msgstr ""
+
+#: includes/services-admin.php:95
+msgid "Manual approval"
+msgstr ""
+
+#: includes/services-admin.php:96
+msgid "Auto-confirm"
+msgstr ""
+
+#: includes/services-admin.php:108 includes/services.php:119 includes/services.php:119
+msgid "Services"
+msgstr ""
+
+#: includes/services-admin.php:109
+msgid "Each service has its own length, places, approval, form fields, calendar and emails."
+msgstr ""
+
+#: includes/services-admin.php:110
+msgid "Add service"
+msgstr ""
+
+#: includes/services-admin.php:121
+#, php-format
+msgid "%1$d places · %2$d min"
+msgstr ""
+
+#: includes/services-admin.php:122
+msgid "Auto"
+msgstr ""
+
+#: includes/services-admin.php:122
+msgid "Manual"
+msgstr ""
+
+#: includes/services-admin.php:126
+msgid "Templates"
+msgstr ""
+
+#: includes/services-admin.php:127
+msgid "Start from a ready-made set of services for your sector: schools, clinics, salons, classes, consultants and events."
+msgstr ""
+
+#: includes/services-admin.php:128
+msgid "Browse templates"
+msgstr ""
+
+#: includes/services-admin.php:138
+msgid "New service"
+msgstr ""
+
+#: includes/services-admin.php:144
+msgid "Basics"
+msgstr ""
+
+#: includes/services-admin.php:144
+msgid "Form fields"
+msgstr ""
+
+#: includes/services-admin.php:144
+msgid "Calendar"
+msgstr ""
+
+#: includes/services-admin.php:144
+msgid "Emails"
+msgstr ""
+
+#: includes/services-admin.php:151
+msgid "Service name"
+msgstr ""
+
+#: includes/services-admin.php:152
+msgid "Description"
+msgstr ""
+
+#: includes/services-admin.php:153
+msgid "Places per slot"
+msgstr ""
+
+#: includes/services-admin.php:154
+msgid "Length in minutes"
+msgstr ""
+
+#: includes/services-admin.php:155
+msgid "Display price (optional)"
+msgstr ""
+
+#: includes/services-admin.php:156
+msgid "Colour"
+msgstr ""
+
+#: includes/services-admin.php:157
+msgid "Registration or prospectus link (optional)"
+msgstr ""
+
+#: includes/services-admin.php:159
+msgid "When someone requests this service"
+msgstr ""
+
+#: includes/services-admin.php:164
+msgid "Wording on the visitor form"
+msgstr ""
+
+#: includes/services-admin.php:171
+msgid "Name, email, phone and consent are always asked. Add only what you really need. Extra details can be personal data, so keep the retention period in Booking settings short."
+msgstr ""
+
+#: includes/services-admin.php:188
+msgid "Extra fields"
+msgstr ""
+
+#: includes/services-admin.php:191
+msgid "One per line: key | label | type. Types: text, date, checkbox, select. For a choice list add the choices after a fourth bar."
+msgstr ""
+
+#: includes/services-admin.php:197
+msgid "Open terms"
+msgstr ""
+
+#: includes/services-admin.php:198
+msgid "Visitors can only book inside these periods. Leave empty to allow every date."
+msgstr ""
+
+#: includes/services-admin.php:201
+msgid "Closures and holidays"
+msgstr ""
+
+#: includes/services-admin.php:202
+msgid "These dates disappear from the visitor form. Dates follow the site time zone."
+msgstr ""
+
+#: includes/services-admin.php:206
+msgid "What visitors can book"
+msgstr ""
+
+#: includes/services-admin.php:211
+msgid "Placeholders:"
+msgstr ""
+
+#: includes/services-admin.php:215
+msgid "Confirmation email (blank uses the site template)"
+msgstr ""
+
+#: includes/services-admin.php:216
+msgid "Parking, directions and what to bring"
+msgstr ""
+
+#: includes/services-admin.php:217
+msgid "Reminder, sent 24 hours before"
+msgstr ""
+
+#: includes/services-admin.php:218
+msgid "Thank-you, sent after the visit"
+msgstr ""
+
+#: includes/services-admin.php:222
+msgid "Send a reminder 24 hours before"
+msgstr ""
+
+#: includes/services-admin.php:223
+msgid "Send a thank-you after the visit"
+msgstr ""
+
+#: includes/services-admin.php:225
+msgid "Preview"
+msgstr ""
+
+#: includes/services-admin.php:229
+msgid "Save service"
+msgstr ""
+
+#: includes/services-admin.php:229
+msgid "Delete this service? Slots must be removed first."
+msgstr ""
+
+#: includes/services-admin.php:229
+msgid "Delete service"
+msgstr ""
+
+#: includes/services-admin.php:246
+msgid "Start from a template"
+msgstr ""
+
+#: includes/services-admin.php:247
+msgid "A template adds ready-made services for your sector, with sensible places, lengths, wording and form fields. Services you have already configured are never overwritten, and you can install more than one template."
+msgstr ""
+
+#: includes/services-admin.php:259
+msgid "Installed"
+msgstr ""
+
+#: includes/services-admin.php:259
+msgid "Install template"
+msgstr ""
+
+#: includes/services-admin.php:264
+msgid "Prefer to start from nothing? Use “Add service” at the top."
+msgstr ""
+
+#: includes/services-admin.php:270 includes/services.php:123 nuvipello-schedule-booking.php:221
+msgid "Access denied."
+msgstr ""
+
+#: nuvipello-schedule-booking.php:36
+msgid "Tour Manager"
+msgstr ""
+
+#: nuvipello-schedule-booking.php:56 nuvipello-schedule-booking.php:56
+msgid "Schedule Booking"
+msgstr ""
+
+#: nuvipello-schedule-booking.php:154 nuvipello-schedule-booking.php:272
+msgid "Slot created"
+msgstr ""
+
+#: nuvipello-schedule-booking.php:155 nuvipello-schedule-booking.php:275
+msgid "Slot updated"
+msgstr ""
+
+#: nuvipello-schedule-booking.php:156 nuvipello-schedule-booking.php:276
+msgid "Slot closed"
+msgstr ""
+
+#: nuvipello-schedule-booking.php:157 nuvipello-schedule-booking.php:274
+msgid "Slot reopened"
+msgstr ""
+
+#: nuvipello-schedule-booking.php:158 nuvipello-schedule-booking.php:273
+msgid "Slot archived"
+msgstr ""
+
+#: nuvipello-schedule-booking.php:159 nuvipello-schedule-booking.php:277
+msgid "Request approved"
+msgstr ""
+
+#: nuvipello-schedule-booking.php:160 nuvipello-schedule-booking.php:278
+msgid "Request declined"
+msgstr ""
+
+#: nuvipello-schedule-booking.php:167 settings.php:87
+msgid "Colour palette"
+msgstr ""
+
+#: nuvipello-schedule-booking.php:168 visitor.php:45
+msgid "Choose a date"
+msgstr ""
+
+#: nuvipello-schedule-booking.php:169 visitor.php:47 visitor.php:53
+msgid "Choose a time"
+msgstr ""
+
+#: nuvipello-schedule-booking.php:170
+msgid "Select a date to see available times."
+msgstr ""
+
+#: nuvipello-schedule-booking.php:171
+msgid "Choose a time with enough places for your group."
+msgstr ""
+
+#: nuvipello-schedule-booking.php:172
+msgid "Choose a date and time."
+msgstr ""
+
+#: nuvipello-schedule-booking.php:173
+msgid "Only 1 spot left"
+msgstr ""
+
+#: nuvipello-schedule-booking.php:174
+msgid "Only 2 spots left"
+msgstr ""
+
+#: nuvipello-schedule-booking.php:175
+#, php-format
+msgid "%d places free"
+msgstr ""
+
+#: nuvipello-schedule-booking.php:176 visitor.php:49
+#, php-format
+msgid "%d available"
+msgstr ""
+
+#: nuvipello-schedule-booking.php:177
+msgid "Daisy"
+msgstr ""
+
+#: nuvipello-schedule-booking.php:178
+msgid "Lotus"
+msgstr ""
+
+#: nuvipello-schedule-booking.php:179
+msgid "Sky"
+msgstr ""
+
+#: nuvipello-schedule-booking.php:180
+msgid "Leaf"
+msgstr ""
+
+#: nuvipello-schedule-booking.php:186
+msgid "Unavailable"
+msgstr ""
+
+#: nuvipello-schedule-booking.php:248
+msgid "Saved."
+msgstr ""
+
+#: nuvipello-schedule-booking.php:248
+msgid "Check the date, capacity or request status."
+msgstr ""
+
+#: nuvipello-schedule-booking.php:248
+msgid "The change could not be saved."
+msgstr ""
+
+#: nuvipello-schedule-booking.php:248
+msgid "A slot already exists at that time."
+msgstr ""
+
+#: nuvipello-schedule-booking.php:248
+msgid "A slot with reserved places cannot be removed or have capacity lowered below those places. A slot with booking history keeps its date and service."
+msgstr ""
+
+#: nuvipello-schedule-booking.php:248
+msgid "The slot is busy. Please try again."
+msgstr ""
+
+#: nuvipello-schedule-booking.php:268
+msgid "No activity yet."
+msgstr ""
+
+#: nuvipello-schedule-booking.php:279
+msgid "Request cancelled"
+msgstr ""
+
+#: nuvipello-schedule-booking.php:296
+msgid "Today"
+msgstr ""
+
+#: nuvipello-schedule-booking.php:298
+#, php-format
+msgid "User #%d"
+msgstr ""
+
+#: nuvipello-schedule-booking.php:356
+msgid "Your booking is confirmed."
+msgstr ""
+
+#: nuvipello-schedule-booking.php:357
+msgid "Your request was received. The organiser will review it."
+msgstr ""
+
+#: nuvipello-schedule-booking.php:358
+msgid "Check your details and try again."
+msgstr ""
+
+#: nuvipello-schedule-booking.php:359
+msgid "That appointment is no longer available. Please choose another."
+msgstr ""
+
+#: nuvipello-schedule-booking.php:360
+msgid "Your request could not be saved. Please try again."
+msgstr ""
+
+#: nuvipello-schedule-booking.php:429
+msgid "Tour request"
+msgstr ""
+
+#: nuvipello-schedule-booking.php:456
+msgid "Staff sign in"
+msgstr ""
+
+#: nuvipello-schedule-booking.php:457
+msgid "Forgot your password?"
+msgstr ""
+
+#: nuvipello-schedule-booking.php:460
+msgid "This account does not have permission to manage bookings."
+msgstr ""
+
+#: settings.php:10
+msgid "Hello {name}, we received your request for {appointment}. We will contact you with a decision."
+msgstr ""
+
+#: settings.php:11
+msgid "Hello {name}, your booking for {appointment} is confirmed."
+msgstr ""
+
+#: settings.php:12
+msgid "Hello {name}, your request for {appointment} has been declined."
+msgstr ""
+
+#: settings.php:13
+msgid "Hello {name}, your booking for {appointment} has been cancelled."
+msgstr ""
+
+#: settings.php:14
+msgid "A new booking request from {name} for {appointment}. Guests: {guests}."
+msgstr ""
+
+#: settings.php:25
+msgid "London time (Europe/London)"
+msgstr ""
+
+#: settings.php:28
+msgid "Coordinated Universal Time (UTC)"
+msgstr ""
+
+#: settings.php:38 settings.php:83
+msgid "Booking settings"
+msgstr ""
+
+#: settings.php:38
+msgid "Settings"
+msgstr ""
+
+#: settings.php:73
+msgid "Business or organisation name"
+msgstr ""
+
+#: settings.php:74
+msgid "Logo URL"
+msgstr ""
+
+#: settings.php:74
+msgid "Address"
+msgstr ""
+
+#: settings.php:75
+msgid "Map link"
+msgstr ""
+
+#: settings.php:75
+msgid "Visitor introduction or reply time"
+msgstr ""
+
+#: settings.php:76
+msgid "Privacy policy URL (defaults to the WordPress privacy page)"
+msgstr ""
+
+#: settings.php:77
+msgid "Staff notification email"
+msgstr ""
+
+#: settings.php:78
+msgid "Anonymise booking contact details this many days after the appointment (0 disables cleanup)"
+msgstr ""
+
+#: settings.php:79
+msgid "Email signature"
+msgstr ""
+
+#: settings.php:79
+msgid "Request received email"
+msgstr ""
+
+#: settings.php:80
+msgid "Approval email"
+msgstr ""
+
+#: settings.php:80
+msgid "Decline email"
+msgstr ""
+
+#: settings.php:81
+msgid "Cancellation email"
+msgstr ""
+
+#: settings.php:81
+msgid "New request email to staff"
+msgstr ""
+
+#: settings.php:91
+msgid "Automatically approve new requests"
+msgstr ""
+
+#: settings.php:92
+msgid "Email placeholders: {name}, {appointment}, {guests}, {business}."
+msgstr ""
+
+#: settings.php:114
+msgid "Choose your city in WordPress time zone settings for daylight saving changes."
+msgstr ""
+
+#: settings.php:117
+msgid "Publish a privacy policy and select it in WordPress or Booking settings to accept new requests."
+msgstr ""
+
+#: settings.php:123
+msgid "New booking request"
+msgstr ""
+
+#: settings.php:123
+msgid "Booking request received"
+msgstr ""
+
+#: settings.php:123
+msgid "Booking confirmed"
+msgstr ""
+
+#: settings.php:123
+msgid "Booking request declined"
+msgstr ""
+
+#: settings.php:123
+msgid "Booking cancelled"
+msgstr ""
+
+#: settings.php:142
+msgid "Email could not be sent"
+msgstr ""
+
+#: validation.php:150
+msgid "Please enter your full name."
+msgstr ""
+
+#: validation.php:151
+msgid "Please enter your email address."
+msgstr ""
+
+#: validation.php:152
+msgid "This email address does not look right. It should look like name@example.com."
+msgstr ""
+
+#: validation.php:153
+#, php-format
+msgid "Did you mean %s?"
+msgstr ""
+
+#: validation.php:154
+msgid "Use it"
+msgstr ""
+
+#: validation.php:155
+msgid "Phone numbers can only contain digits, spaces and + - ( )."
+msgstr ""
+
+#: validation.php:156
+msgid "This country code is not recognised."
+msgstr ""
+
+#: validation.php:157
+#, php-format
+msgid "Enter a valid %1$s number. Example: %2$s."
+msgstr ""
+
+#: validation.php:158
+msgid "Please enter a phone number."
+msgstr ""
+
+#: validation.php:159
+#, php-format
+msgid "Numbers from %s are not accepted for bookings."
+msgstr ""
+
+#: validation.php:160
+#, php-format
+msgid "Will be saved as %s"
+msgstr ""
+
+#: validation.php:161 validation.php:229
+msgid "Phone number"
+msgstr ""
+
+#: validation.php:162
+msgid "Country code"
+msgstr ""
+
+#: validation.php:163
+#, php-format
+msgid "Enter a number of guests between 1 and %d."
+msgstr ""
+
+#: validation.php:164
+#, php-format
+msgid "Only %d places are left at this time."
+msgstr ""
+
+#: validation.php:165
+msgid "Please tick this box to continue."
+msgstr ""
+
+#: validation.php:166
+msgid "Please fix the highlighted field before sending."
+msgstr ""
+
+#: validation.php:167
+#, php-format
+msgid "Please fix the %d highlighted fields before sending."
+msgstr ""
+
+#: validation.php:168
+msgid "Please check this field."
+msgstr ""
+
+#: validation.php:169
+#, php-format
+msgid "Bookings must be made at least %d hours in advance. Please choose a later time."
+msgstr ""
+
+#: validation.php:170
+#, php-format
+msgid "Bookings can only be made up to %d days ahead. Please choose an earlier date."
+msgstr ""
+
+#: validation.php:171
+msgid "Bookings are not available for that phone number’s country."
+msgstr ""
+
+#: validation.php:179 validation.php:179 validation.php:213
+msgid "Booking rules"
+msgstr ""
+
+#: validation.php:214
+msgid "These rules are checked in the visitor’s browser while they type and again on the server before a request is saved."
+msgstr ""
+
+#: validation.php:218
+msgid "Default phone country"
+msgstr ""
+
+#: validation.php:223
+msgid "Accepted phone countries"
+msgstr ""
+
+#: validation.php:228
+msgid "Leave everything unselected to accept all countries. Hold Ctrl or Cmd to select several."
+msgstr ""
+
+#: validation.php:230
+msgid "Phone number is required"
+msgstr ""
+
+#: validation.php:231
+msgid "Maximum guests per request"
+msgstr ""
+
+#: validation.php:233
+msgid "Minimum notice (hours)"
+msgstr ""
+
+#: validation.php:235
+msgid "0 means no minimum. For example 24 blocks bookings less than a day ahead."
+msgstr ""
+
+#: validation.php:236
+msgid "Booking window (days ahead)"
+msgstr ""
+
+#: validation.php:238
+msgid "0 means no limit."
+msgstr ""
+
+#: validation.php:239
+msgid "Email check"
+msgstr ""
+
+#: validation.php:240
+msgid "Also check that the email domain can receive mail (server-side DNS lookup)"
+msgstr ""
+
+#: visitor.php:11
+msgid "Choose a time and tell us who will be coming."
+msgstr ""
+
+#: visitor.php:12
+msgid "View map"
+msgstr ""
+
+#: visitor.php:14
+msgid "No payment at booking"
+msgstr ""
+
+#: visitor.php:15
+msgid "Email updates"
+msgstr ""
+
+#: visitor.php:16
+msgid "Your details stay private"
+msgstr ""
+
+#: visitor.php:25
+#, php-format
+msgid "%d minutes"
+msgstr ""
+
+#: visitor.php:30
+msgid "Request sent"
+msgstr ""
+
+#: visitor.php:34
+msgid "No appointment times are currently available."
+msgstr ""
+
+#: visitor.php:34
+msgid "Online booking is currently unavailable. Please contact the organiser."
+msgstr ""
+
+#: visitor.php:46
+msgid "Appointment date and time"
+msgstr ""
+
+#: visitor.php:54
+msgid "Select a date first."
+msgstr ""
+
+#: visitor.php:55
+#, php-format
+msgid "Times shown in %s."
+msgstr ""
+
+#: visitor.php:59
+msgid "Your details"
+msgstr ""
+
+#: visitor.php:62
+msgid "Email address"
+msgstr ""
+
+#: visitor.php:63 visitor.php:76
+msgid "(optional)"
+msgstr ""
+
+#: visitor.php:76
+msgid "Note"
+msgstr ""
+
+#: visitor.php:76
+msgid "Anything else we should know about your booking?"
+msgstr ""
+
+#: visitor.php:77
+msgid "I have read the"
+msgstr ""
+
+#: visitor.php:77
+msgid "privacy policy"
+msgstr ""
+
+#: visitor.php:77
+msgid "and agree that the organiser may use these details to reply to my request."
+msgstr ""
+
+#: visitor.php:80
+msgid "Request a booking"
+msgstr ""
+
+#: visitor.php:81
+msgid "Booking updates are sent to the email address you provide."
+msgstr ""
+
+#: visitor.php:85
+msgid "Your request"
+msgstr ""
+
+#: visitor.php:86 visitor.php:87
+msgid "Not chosen yet"
+msgstr ""
+
+#: visitor.php:87
+msgid "Time"
+msgstr ""
+
+#: visitor.php:88
+msgid "Guests"
+msgstr ""
+
+#: visitor.php:89
+msgid "Automatic confirmation"
+msgstr ""
+
+#: visitor.php:89
+msgid "Pending until the organiser confirms"
+msgstr ""
+
+#: visitor.php:31
+#, php-format
+msgid "%d guest"
+msgid_plural "%d guests"
+msgstr[0] ""
+msgstr[1] ""

@@ -1,0 +1,5 @@
+Numbering rules derived from Google libphonenumber resources/PhoneNumberMetadata.xml.
+Copyright (C) 2009 The Libphonenumber Authors. Licensed under Apache-2.0.
+Source: https://github.com/google/libphonenumber
+Metadata Git blob: 3136b0c2c76b4d974102d22ab018e4d97b7f50e4
+Modified for Nuvipello: geographic region rules, national prefix parsing and contact number patterns extracted into compact JSON.

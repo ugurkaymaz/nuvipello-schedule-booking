@@ -1,0 +1,20 @@
+name: Release
+on:
+  push:
+    tags: ['v*']
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check tag matches plugin version
+        run: |
+          VERSION="$(grep -m1 '^ \* Version:' nuvipello-schedule-booking.php | sed 's/.*Version:[[:space:]]*//')"
+          [ "v$VERSION" = "${GITHUB_REF_NAME}" ] || { echo "Tag ${GITHUB_REF_NAME} does not match version $VERSION"; exit 1; }
+      - run: ./bin/check-version.sh
+      - run: ./bin/build-zip.sh
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: dist/*.zip
+          generate_release_notes: true

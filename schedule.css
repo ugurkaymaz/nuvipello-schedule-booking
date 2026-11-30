@@ -1,0 +1,271 @@
+.nuv-booking-ui {
+    --bg: #faf7f0; --card: #fff; --tx: #2b2a33; --mut: #6d6b78; --bd: #e6e1d3;
+    --pri: rgb(var(--accent-rgb)); --pri-tx: #2b2a33; --ok: #17633e; --okbg: #dff3e8;
+    --wa: #844e00; --wabg: #fff0d1; --no: #a2231c; --nobg: #fbe0de;
+    box-sizing: border-box;
+    max-width: 880px;
+    margin: 1.5rem auto;
+    padding: 16px;
+    border-radius: 14px;
+    background: var(--bg);
+    color: var(--tx);
+    font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+    .nuv-booking-ui {
+        --bg: #1a1a1f; --card: #24242b; --tx: #f0eee8; --mut: #a3a1ad; --bd: #383840;
+        --ok: #6fd6a0; --okbg: #1d3a2c; --wa: #f2c460; --wabg: #3d3015; --no: #ff9a92; --nobg: #47211f;
+    }
+}
+.nuv-booking-ui * { box-sizing: border-box; }
+.nuv-booking-ui [hidden] { display: none !important; }
+.nuv-booking-ui :focus-visible { outline: 2px solid var(--tx); outline-offset: 3px; }
+.nuv-booking-ui .nuv-card { padding: 16px; margin: 0 0 14px; border: 1px solid var(--bd); border-radius: 14px; background: var(--card); }
+.nuv-booking-ui :is(h2, legend) { padding: 0; margin: 0 0 10px; color: var(--tx); font: 700 16px/1.35 system-ui, sans-serif; }
+.nuv-booking-ui p { margin: 0 0 10px; }
+.nuv-booking-ui .nuv-note { color: var(--mut); font-size: 12px; }
+.nuv-booking-ui fieldset { border: 0; margin: 0 0 16px; padding: 0; min-width: 0; }
+.nuv-booking-ui .nuv-schedule__choices, .nuv-booking-ui nav { display: flex; flex-wrap: wrap; gap: 8px; }
+.nuv-booking-ui .nuv-schedule__choices button {
+    background: var(--bg); color: var(--tx); border: 1px solid var(--bd);
+    border-radius: 12px; cursor: pointer; font: inherit; text-align: start; padding: 8px 12px; min-height: 44px;
+}
+.nuv-booking-ui .nuv-schedule__choices button[aria-pressed="true"] { border-color: var(--pri); box-shadow: 0 0 0 2px var(--pri); }
+.nuv-booking-ui .nuv-schedule__choices small { display: block; color: var(--mut); font-size: 11px; }
+.nuv-booking-ui .nuv-bar { display: block; height: 5px; border-radius: 3px; background: var(--bd); overflow: hidden; margin-top: 5px; }
+.nuv-booking-ui .nuv-bar span { display: block; height: 100%; background: var(--pri); }
+.nuv-booking-ui label { display: block; font-size: 13px; font-weight: 600; margin: 4px 0; }
+.nuv-booking-ui :is(input:not([type="hidden"],[type="checkbox"],[type="submit"]), select, textarea) {
+    width: 100%; margin-top: 4px; padding: 9px 10px; border: 1px solid var(--bd);
+    border-radius: 9px; background: var(--bg); color: var(--tx); font: inherit;
+}
+.nuv-booking-ui .nuv-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 10px; }
+.nuv-booking-ui :is(.nuv-button, .button, input[type="submit"]) {
+    display: inline-block; padding: 8px 14px; border: 1px solid var(--bd); border-radius: 10px;
+    background: var(--card); color: var(--tx); text-decoration: none; font: inherit; font-weight: 600; cursor: pointer;
+}
+.nuv-booking-ui :is(.nuv-button, .button-primary, input[type="submit"]) { background: var(--pri); color: var(--pri-tx); border-color: var(--pri); }
+.nuv-booking-ui nav { margin-bottom: 10px; }
+.nuv-booking-ui nav a { border-radius: 999px; }
+.nuv-booking-ui button[value="approved"], .nuv-booking-ui .nuv-badge[data-state="approved"], .nuv-booking-ui .nuv-message { background: var(--okbg); color: var(--ok); }
+.nuv-booking-ui button[value="declined"], .nuv-booking-ui .nuv-badge[data-state="declined"], .nuv-booking-ui .nuv-message-error { background: var(--nobg); color: var(--no); }
+.nuv-booking-ui .nuv-badge[data-state="pending"] { background: var(--wabg); color: var(--wa); }
+.nuv-booking-ui .nuv-message { padding: 12px; border-radius: 10px; }
+.nuv-booking-ui .nuv-badge { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 12px; font-weight: 600; }
+.nuv-booking-ui .nuv-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin: 0 0 14px; }
+.nuv-booking-ui .nuv-stat { padding: 10px 12px; border: 1px solid var(--bd); border-radius: 12px; background: var(--card); }
+.nuv-booking-ui .nuv-stat strong { display: block; font-size: 22px; }
+.nuv-booking-ui .nuv-stat span { font-size: 12px; color: var(--mut); }
+.nuv-booking-ui .nuv-table-wrap { overflow-x: auto; }
+.nuv-booking-ui table { width: 100%; border-collapse: collapse; min-width: 600px; font-size: 13px; }
+.nuv-booking-ui :is(th, td) { text-align: start; padding: 9px 8px; border-bottom: 1px solid var(--bd); overflow-wrap: anywhere; }
+.nuv-booking-ui th { color: var(--mut); font-size: 12px; }
+.nuv-booking-ui details { margin: 4px 0 10px; }
+.nuv-booking-ui details form { display: flex; flex-wrap: wrap; align-items: end; gap: 8px; padding-block: 8px; }
+.nuv-booking-ui.nuv-login { max-width: 452px; }
+.nuv-booking-ui.nuv-login .nuv-card:last-child { margin-bottom: 0; }
+@media (max-width: 560px) {
+    .nuv-booking-ui .nuv-fields { grid-template-columns: 1fr; }
+    .nuv-booking-ui .nuv-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* The prototype's depth and colour treatments are scoped to the booking UI. */
+.nuv-booking-ui {
+    background:
+        radial-gradient(900px 400px at 85% -10%, rgb(var(--accent-rgb) / 18%), transparent 60%),
+        radial-gradient(700px 400px at -10% 30%, rgb(31 138 85 / 10%), transparent 60%),
+        var(--bg);
+}
+.nuv-booking-ui :is(.nuv-card, .nuv-stat) {
+    box-shadow: 0 1px 0 var(--bd), 0 10px 24px rgb(60 40 0 / 8%);
+}
+.nuv-booking-ui .nuv-stat { border-bottom: 3px solid var(--pri); }
+.nuv-booking-ui .nuv-stat strong { font-size: 26px; }
+.nuv-booking-ui :is(.nuv-button, .button, input[type="submit"], .nuv-schedule__choices button) {
+    transition: transform .12s ease, box-shadow .15s ease, background-color .15s ease;
+}
+.nuv-booking-ui :is(.nuv-button, .button-primary, input[type="submit"]) {
+    background: linear-gradient(180deg, rgb(var(--highlight-rgb)), var(--pri));
+    box-shadow: 0 4px 0 rgb(var(--edge-rgb)), 0 8px 14px rgb(var(--edge-rgb) / 27%), inset 0 1px 0 rgb(255 255 255 / 55%);
+}
+.nuv-booking-ui .nuv-schedule__choices button {
+    border-radius: 14px;
+    box-shadow: 0 3px 0 var(--bd), 0 7px 12px rgb(60 40 0 / 6%);
+}
+.nuv-booking-ui .nuv-schedule__choices button[aria-pressed="true"] {
+    background: linear-gradient(180deg, rgb(var(--highlight-rgb) / 32%), rgb(var(--accent-rgb) / 16%));
+    box-shadow: 0 0 0 2px var(--pri), 0 4px 0 rgb(var(--edge-rgb)), 0 8px 14px rgb(var(--edge-rgb) / 23%);
+}
+.nuv-booking-ui button[value="approved"] { box-shadow: 0 2px 0 var(--ok); }
+.nuv-booking-ui button[value="declined"] { box-shadow: 0 2px 0 var(--no); }
+.nuv-booking-ui nav a:not(.button-primary) { box-shadow: 0 2px 0 var(--bd); }
+.nuv-booking-ui .nuv-bar { height: 7px; border-radius: 4px; box-shadow: inset 0 1px 2px rgb(0 0 0 / 15%); }
+.nuv-booking-ui .nuv-bar span { background: linear-gradient(90deg, rgb(var(--highlight-rgb)), var(--pri)); }
+.nuv-booking-ui :is(input:not([type="hidden"], [type="checkbox"], [type="submit"]), select, textarea) {
+    box-shadow: inset 0 2px 3px rgb(0 0 0 / 6%);
+}
+.nuv-booking-ui :is(input:not([type="submit"], [type="checkbox"]), select, textarea):focus-visible {
+    border-color: var(--pri);
+    box-shadow: 0 0 0 3px rgb(var(--accent-rgb) / 35%);
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .nuv-booking-ui :is(.nuv-button, .button, input[type="submit"], .nuv-schedule__choices button):not(:disabled):hover {
+        transform: translateY(-2px);
+    }
+    .nuv-booking-ui :is(.nuv-button, .button, input[type="submit"], .nuv-schedule__choices button):not(:disabled):active {
+        transform: translateY(2px);
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .nuv-booking-ui :is(.nuv-button, .button, input[type="submit"], .nuv-schedule__choices button) { transition: none; }
+}
+@media (max-width: 560px) {
+    .nuv-booking-ui { padding: 10px; }
+    .nuv-booking-ui .nuv-card { padding: 12px; }
+    .nuv-booking-ui .nuv-schedule__choices { gap: 10px; }
+}
+
+.nuv-booking-ui, .nuv-booking-ui .nuv-palette button[data-color="daisy"] {
+    --accent-rgb: 242 183 5; --highlight-rgb: 255 216 77; --edge-rgb: 184 135 0;
+}
+
+.nuv-booking-ui[data-palette="lotus"], .nuv-booking-ui .nuv-palette button[data-color="lotus"] {
+    --accent-rgb: 232 106 160; --highlight-rgb: 255 156 197; --edge-rgb: 168 61 110;
+}
+
+.nuv-booking-ui[data-palette="sky"], .nuv-booking-ui .nuv-palette button[data-color="sky"] {
+    --accent-rgb: 74 163 232; --highlight-rgb: 124 196 255; --edge-rgb: 42 111 168;
+}
+
+.nuv-booking-ui[data-palette="leaf"], .nuv-booking-ui .nuv-palette button[data-color="leaf"] {
+    --accent-rgb: 92 196 137; --highlight-rgb: 142 230 179; --edge-rgb: 47 138 91;
+}
+
+.nuv-booking-ui .nuv-palette { display: flex; gap: 12px; margin: 4px 0 18px; }
+.nuv-booking-ui .nuv-palette button {
+    width: 30px; height: 30px; padding: 0; border: 2px solid white; border-radius: 50%;
+    background: linear-gradient(rgb(var(--highlight-rgb)), rgb(var(--accent-rgb)));
+    box-shadow: 0 3px 0 rgb(var(--edge-rgb)); cursor: pointer;
+}
+.nuv-booking-ui .nuv-palette button[aria-pressed="true"] { outline: 2px solid var(--tx); outline-offset: 2px; }
+.nuv-booking-ui .nuv-palette button:focus-visible { outline: 3px dashed var(--tx); outline-offset: 3px; }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .nuv-booking-ui .nuv-palette button:hover { transform: translateY(-2px); }
+}
+
+.nuv-booking-ui.nuv-dashboard {
+    container-type:inline-size;
+    --pri-hi:rgb(var(--highlight-rgb)); --pri-edge:rgb(var(--edge-rgb)); --sh:rgb(60 40 0 / .10);
+    width:min(1120px,calc(100vw - 48px)); max-width:none; position:relative; left:50%; transform:translateX(-50%);
+    margin:1rem 0; padding:clamp(10px,2vw,18px);
+}
+.nuv-dashboard button { font:inherit;cursor:pointer;color:inherit }
+.nuv-dashboard .nuv-db-btn { border:0;border-radius:12px;padding:10px 18px;font-weight:700;color:#2b2a33;background:linear-gradient(180deg,var(--pri-hi),var(--pri));box-shadow:0 5px 0 var(--pri-edge),0 10px 16px rgb(var(--edge-rgb) / .3),inset 0 1px 0 rgba(255,255,255,.55);transition:transform .12s,box-shadow .12s,filter .15s }
+.nuv-dashboard .nuv-db-btn:hover { transform:translateY(-2px);filter:brightness(1.05) }
+.nuv-dashboard .nuv-db-btn:active { transform:translateY(4px);box-shadow:0 1px 0 var(--pri-edge) }
+.nuv-dashboard .nuv-db-btn.nuv-db-sm { padding:6px 12px;font-size:13px;border-radius:10px;box-shadow:0 3px 0 rgba(0,0,0,.2) }
+.nuv-dashboard .nuv-db-btn.nuv-db-sm:active { box-shadow:0 0 0 rgba(0,0,0,.2);transform:translateY(3px) }
+.nuv-dashboard .nuv-db-btn.nuv-db-ok { background:var(--okbg);color:var(--ok);box-shadow:0 3px 0 var(--ok) }
+.nuv-dashboard .nuv-db-btn.nuv-db-no { background:var(--nobg);color:var(--no);box-shadow:0 3px 0 var(--no) }
+.nuv-dashboard .nuv-db-btn.nuv-db-gh { background:var(--card);color:var(--tx);border:1px solid var(--bd);box-shadow:0 3px 0 var(--bd) }
+.nuv-dashboard .nuv-db-btn.nuv-db-w { background:#fff;box-shadow:0 5px 0 rgba(0,0,0,.18),0 10px 16px rgba(0,0,0,.12) }
+.nuv-dashboard .nuv-db-top { display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px;flex-wrap:wrap }
+.nuv-dashboard .nuv-db-brand { font-weight:800;font-size:17px }
+.nuv-dashboard .nuv-db-brand small { display:block;font-weight:400;color:var(--mut);font-size:12px }
+.nuv-dashboard .nuv-db-sw { display:flex;gap:8px;align-items:center }
+.nuv-dashboard .nuv-db-sw button { width:24px;height:24px;border-radius:50%;border:2px solid #fff;padding:0;box-shadow:0 3px 0 rgba(0,0,0,.25);transition:transform .12s }
+.nuv-dashboard .nuv-db-sw button:hover { transform:translateY(-2px) scale(1.1) }
+.nuv-dashboard .nuv-db-sw button[aria-pressed="true"] { outline:3px solid var(--tx);outline-offset:2px }
+.nuv-dashboard .nuv-db-hero { position:relative;overflow:hidden;border-radius:22px;padding:24px 26px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;background:linear-gradient(135deg,var(--pri-hi),var(--pri));color:#2b2a33;box-shadow:0 6px 0 var(--pri-edge),0 20px 34px rgb(var(--edge-rgb) / .3);margin-bottom:18px }
+.nuv-dashboard .nuv-db-hero:after { content:"";position:absolute;right:-50px;top:-70px;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.55),rgba(255,255,255,0) 70%) }
+.nuv-dashboard .nuv-db-hero h2 { margin:0;font-size:24px }
+.nuv-dashboard .nuv-db-hero p { margin:4px 0 0;opacity:.8 }
+.nuv-dashboard .nuv-db-hero .nuv-db-acts { display:flex;gap:10px;position:relative;z-index:1;flex-wrap:wrap }
+.nuv-dashboard .nuv-db-stats { display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:18px }
+@media(max-width:820px) {
+.nuv-dashboard .nuv-db-stats { grid-template-columns:repeat(2,1fr) }
+}
+.nuv-dashboard .nuv-db-stat { display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:14px;box-shadow:0 4px 0 var(--bd),0 12px 22px var(--sh);transition:transform .2s }
+.nuv-dashboard .nuv-db-stat:hover { transform:translateY(-3px) }
+.nuv-dashboard .nuv-db-ico { width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:22px;background:rgb(var(--accent-rgb) / .2);flex:none }
+.nuv-dashboard .nuv-db-stat b { display:block;font-size:26px;line-height:1.1 }
+.nuv-dashboard .nuv-db-stat span { font-size:12px;color:var(--mut) }
+.nuv-dashboard .nuv-db-stat.nuv-db-hot .nuv-db-ico { background:var(--wabg);animation:nuv-staff-pulse 1.8s infinite }
+.nuv-dashboard .nuv-db-grid { display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:18px;align-items:start }
+@media(max-width:900px) {
+.nuv-dashboard .nuv-db-grid { grid-template-columns:1fr }
+}
+.nuv-dashboard .nuv-db-panel { background:var(--card);border:1px solid var(--bd);border-radius:20px;padding:18px;margin-bottom:18px;box-shadow:0 4px 0 var(--bd),0 14px 26px var(--sh) }
+.nuv-dashboard .nuv-db-ph { display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px;flex-wrap:wrap }
+.nuv-dashboard h2 { margin:0;font-size:17px }
+.nuv-dashboard .nuv-db-chips { display:flex;gap:6px;flex-wrap:wrap }
+.nuv-dashboard .nuv-db-chip { border:1px solid var(--bd);background:var(--bg);border-radius:999px;padding:5px 12px;font-size:13px;box-shadow:0 3px 0 var(--bd);transition:transform .12s }
+.nuv-dashboard .nuv-db-chip:hover { transform:translateY(-2px) }
+.nuv-dashboard .nuv-db-chip:active { transform:translateY(2px);box-shadow:none }
+.nuv-dashboard .nuv-db-chip[aria-current="page"] { background:linear-gradient(180deg,var(--pri-hi),var(--pri));border-color:var(--pri);color:#2b2a33;font-weight:700;box-shadow:0 3px 0 var(--pri-edge) }
+.nuv-dashboard .nuv-db-req { display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;padding:12px;border:1px solid var(--bd);border-radius:16px;margin-bottom:10px;background:var(--bg);animation:nuv-staff-rise .35s ease both }
+@media(max-width:560px) {
+.nuv-dashboard .nuv-db-req { grid-template-columns:auto 1fr }
+.nuv-dashboard .nuv-db-req .nuv-db-ra { grid-column:1/-1 }
+}
+.nuv-dashboard .nuv-db-av { width:42px;height:42px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800;box-shadow:0 3px 0 rgba(0,0,0,.2) }
+.nuv-dashboard .nuv-db-req .nuv-db-n { font-weight:700 }
+.nuv-dashboard .nuv-db-req .nuv-db-m { font-size:12px;color:var(--mut) }
+.nuv-dashboard .nuv-db-tags { display:flex;gap:6px;flex-wrap:wrap;margin-top:4px }
+.nuv-dashboard .nuv-db-tag { font-size:12px;padding:2px 9px;border-radius:999px;background:var(--card);border:1px solid var(--bd) }
+.nuv-dashboard .nuv-db-badge { font-size:12px;font-weight:700;padding:2px 10px;border-radius:999px }
+.nuv-dashboard .nuv-db-b-p { background:var(--wabg);color:var(--wa) }
+.nuv-dashboard .nuv-db-b-a { background:var(--okbg);color:var(--ok) }
+.nuv-dashboard .nuv-db-b-r { background:var(--nobg);color:var(--no) }
+.nuv-dashboard .nuv-db-ra { display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:flex-end }
+.nuv-dashboard .nuv-db-empty { text-align:center;padding:26px 10px;color:var(--mut) }
+.nuv-dashboard .nuv-db-empty .nuv-db-big { font-size:38px;display:block }
+.nuv-dashboard .nuv-db-slot { display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;padding:10px;border:1px solid var(--bd);border-radius:16px;margin-bottom:10px;background:var(--bg);animation:nuv-staff-rise .35s ease both }
+.nuv-dashboard .nuv-db-date { width:52px;text-align:center;border-radius:14px;background:var(--card);border:1px solid var(--bd);padding:4px 0;box-shadow:0 3px 0 var(--bd) }
+.nuv-dashboard .nuv-db-date b { display:block;font-size:20px;line-height:1.1 }
+.nuv-dashboard .nuv-db-date small { font-size:11px;text-transform:uppercase;color:var(--mut);letter-spacing:.05em }
+.nuv-dashboard .nuv-db-ring { --p:0;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--pri) calc(var(--p)*1%),var(--bd) 0);position:relative;font-size:11px;font-weight:700 }
+.nuv-dashboard .nuv-db-ring:before { content:"";position:absolute;inset:5px;border-radius:50%;background:var(--bg) }
+.nuv-dashboard .nuv-db-ring span { position:relative }
+.nuv-dashboard .nuv-db-ring.nuv-db-full { background:conic-gradient(var(--no) 100%,var(--bd) 0) }
+.nuv-dashboard .nuv-db-tl { list-style:none;margin:0;padding:0 0 0 14px;border-left:2px solid var(--bd) }
+.nuv-dashboard .nuv-db-tl li { position:relative;padding:0 0 12px 14px;font-size:13px }
+.nuv-dashboard .nuv-db-tl li:before { content:"";position:absolute;left:-22px;top:5px;width:10px;height:10px;border-radius:50%;background:var(--pri);box-shadow:0 0 0 3px var(--card) }
+.nuv-dashboard .nuv-db-tl small { display:block;color:var(--mut) }
+.nuv-dashboard .nuv-db-dr { display:flex;gap:10px;margin-top:20px;flex-wrap:wrap }
+.nuv-dashboard .nuv-db-hint { font-size:12px;color:var(--mut);margin-top:6px }
+.nuv-dashboard .nuv-db-hero h2 { color:#2b2a33;font-weight:750;line-height:1.25 }
+.nuv-dashboard .nuv-db-hero p, .nuv-dashboard .nuv-db-req p { margin:0 }
+.nuv-dashboard .nuv-db-btn, .nuv-dashboard .nuv-db-chip { display:inline-block;text-decoration:none }
+.nuv-dashboard .nuv-db-chip { color:var(--tx) }
+.nuv-dashboard .nuv-db-hero .nuv-db-btn { color:#2b2a33 }
+.nuv-dashboard .nuv-db-palette-host .nuv-palette { margin:4px }
+.nuv-dashboard .nuv-db-palette-host button { width:24px;height:24px }
+.nuv-dashboard .nuv-db-req { overflow-wrap:anywhere }
+.nuv-dashboard .nuv-db-req .nuv-db-av { text-transform:uppercase }
+.nuv-dashboard .nuv-db-ra form { display:flex;gap:6px;flex-wrap:wrap;margin:0 }
+.nuv-dashboard .nuv-db-staff-drawer { position:fixed;inset:0 0 0 auto;width:min(400px,100%);height:100%;max-height:100%;max-width:100%;margin:0;border:0;padding:24px;background:var(--card);color:var(--tx);overflow:auto }
+.nuv-dashboard .nuv-db-staff-drawer::backdrop { background:rgb(0 0 0 / .4) }
+.nuv-dashboard .nuv-db-staff-drawer label { margin:14px 0 }
+@media(max-width:520px)  {
+.nuv-dashboard .nuv-db-stat { gap:8px;padding:9px }
+.nuv-dashboard .nuv-db-ico { width:32px;height:32px;font-size:18px }
+.nuv-dashboard .nuv-db-slot { grid-template-columns:auto minmax(0,1fr) }
+.nuv-dashboard .nuv-db-slot .nuv-db-ra { grid-column:2;justify-content:start }
+}
+
+@keyframes nuv-staff-rise {from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes nuv-staff-pulse {50%{box-shadow:0 0 0 6px rgb(var(--accent-rgb) / .12)}}
+@media(prefers-reduced-motion:reduce){.nuv-dashboard *{animation:none!important;transition:none!important}}
+@media(max-width:600px){.nuv-booking-ui.nuv-dashboard{width:100%;left:auto;transform:none}}
+
+.nuv-dashboard .nuv-db-stat { color:var(--tx); text-decoration:none; }
+.nuv-dashboard .nuv-db-stat[aria-current="page"] { border-color:var(--pri-edge); }
+#wpbody-content .nuv-booking-ui.nuv-dashboard { width:auto; max-width:1120px; margin:1rem 20px 1rem 0; left:auto; transform:none; }
+
+.nuv-dashboard .nuv-db-contact { margin-top: 5px; font-size: 13px; overflow-wrap: anywhere; }
+.nuv-dashboard .nuv-db-note-text { white-space: pre-line; }
+
+.nuv-public .nuv-note, .nuv-public .nuv-schedule__choices small { color:var(--tx); font-size:0.875rem; }
+.nuv-public .nuv-school-logo { max-width:120px; max-height:56px; object-fit:contain; }
+.nuv-toast { position:fixed; z-index:1000; right:16px; bottom:16px; padding:12px 20px; border-radius:10px; background:#23262e; color:white; }

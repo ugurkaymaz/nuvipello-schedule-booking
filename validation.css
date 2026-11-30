@@ -1,0 +1,22 @@
+/* Live validation for the booking form (0.4.0). Colours reuse the plugin's --no / --ok when present. */
+form.nuv-schedule .nuvv-phone{display:flex;gap:.5rem;align-items:stretch}
+form.nuv-schedule .nuvv-cc{flex:0 0 12rem;max-width:48%;text-overflow:ellipsis}
+form.nuv-schedule .nuvv-phone input{flex:1;min-width:0}
+form.nuv-schedule .nuvv-msg{display:flex;gap:.45rem;align-items:flex-start;margin-top:.35rem;font-size:.85rem;line-height:1.35;font-weight:500}
+form.nuv-schedule .nuvv-msg[hidden]{display:none}
+form.nuv-schedule .nuvv-msg::before{flex:none;width:1.15em;height:1.15em;border-radius:50%;display:grid;place-items:center;font-size:.8em;font-weight:800;color:#fff;margin-top:.05em}
+form.nuv-schedule .nuvv-msg[data-type="error"]{color:var(--no,#b3261e)}
+form.nuv-schedule .nuvv-msg[data-type="error"]::before{content:"!";background:var(--no,#b3261e)}
+form.nuv-schedule .nuvv-msg[data-type="warn"]{color:var(--wa,#8a5a00)}
+form.nuv-schedule .nuvv-msg[data-type="warn"]::before{content:"?";background:var(--wa,#8a5a00)}
+form.nuv-schedule .nuvv-msg[data-type="ok"]{color:var(--ok,#1f6b45)}
+form.nuv-schedule .nuvv-msg[data-type="ok"]::before{content:"✓";background:var(--ok,#1f8a55)}
+form.nuv-schedule .nuvv-msg button{margin-left:.35rem;border:0;background:none;color:inherit;font:inherit;font-weight:700;text-decoration:underline;cursor:pointer;padding:0}
+form.nuv-schedule .nuvv-error :is(input,select,textarea){border-color:var(--no,#b3261e)!important;box-shadow:0 0 0 3px rgba(179,38,30,.2)!important}
+form.nuv-schedule .nuvv-valid :is(input,select,textarea){border-color:var(--ok,#1f8a55)!important}
+form.nuv-schedule .nuvv-error{animation:nuvv-shake .35s}
+form.nuv-schedule .nuvv-summary{margin:0 0 1rem;padding:.75rem 1rem;border-radius:12px;background:var(--nobg,#fbe0de);color:var(--no,#b3261e);font-weight:600}
+form.nuv-schedule .nuvv-summary[hidden]{display:none}
+@keyframes nuvv-shake{20%{transform:translateX(-4px)}40%{transform:translateX(4px)}60%{transform:translateX(-3px)}80%{transform:translateX(2px)}}
+@media (max-width:520px){form.nuv-schedule .nuvv-phone{flex-direction:column}form.nuv-schedule .nuvv-cc{max-width:100%;flex-basis:auto}}
+@media (prefers-reduced-motion:reduce){form.nuv-schedule .nuvv-error{animation:none}}
